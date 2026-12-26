@@ -11,7 +11,7 @@
 ## Dependencies
 - ESP32Servo
 
-## Installatiion
+## Installation
 1. Clone this repository.
 2. Open the project in VSCode.
 3. Build using PlatformIO.

@@ -8,9 +8,10 @@
 #include <Arduino.h>
 #include <WiFi.h>
 //#include <Servo.h>
+#include <ESP32Servo.h>
 
 const char* ssid = "SSID";       // 雙引號內，修改為你要 ESP32 連上的 WiFi 網路名稱 SSID
-const char* password = "PASSWORD";   // 雙引號內，鍵入此網路的密碼
+const char* password = "password";   // 雙引號內，鍵入此網路的密碼
 
 Servo myservo;  // create servo object to control a servo
 WiFiServer server(80);  //設定網路伺服器 port number 為 80
